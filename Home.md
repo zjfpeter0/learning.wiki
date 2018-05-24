@@ -24,4 +24,5 @@ Problem：Ubuntu Give up waiting for root device
 启动时选择ubuntu， 按e，进入grub menu list修改，修改root uuid
 顺利启动后，要在系统中修改/boot/grub/grub.cfb,否则依旧会出现Problem：Ubuntu Give up waiting for root device
 
-#待解决问题 备份后依旧出现的问题，启动后出现gnome-software问题，显示ubuntu内部错误
+# 待解决问题 
+备份后依旧出现的问题，启动后出现gnome-software问题，显示ubuntu内部错误
