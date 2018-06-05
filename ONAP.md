@@ -8,3 +8,5 @@ mysql -uroot -proot
 mysql
 * 查看所有的数据库
 show databases;
+* 查看所有的表
+show tables;
